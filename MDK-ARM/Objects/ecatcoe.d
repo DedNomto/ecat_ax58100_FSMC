@@ -1,0 +1,9 @@
+objects\ecatcoe.o: ..\ECAT_IO\Src\ecatcoe.c
+objects\ecatcoe.o: ..\ECAT_IO\Src\ecat_def.h
+objects\ecatcoe.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+objects\ecatcoe.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+objects\ecatcoe.o: ..\ECAT_IO\Src\sdoserv.h
+objects\ecatcoe.o: ..\ECAT_IO\Src\ecatcoe.h
+objects\ecatcoe.o: ..\ECAT_IO\Src\mailbox.h
+objects\ecatcoe.o: ..\ECAT_IO\Src\ecatcoe.h
+objects\ecatcoe.o: ..\ECAT_IO\Src\mailbox.h
